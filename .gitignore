@@ -1,0 +1,21 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Caches do Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE (PyCharm)
+.idea/
+
+# macOS
+.DS_Store
+
+# Arquivos compactados (datasets baixados; manter apenas os CSVs extraídos)
+*.zip
